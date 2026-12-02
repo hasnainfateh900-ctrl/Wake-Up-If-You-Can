@@ -1,0 +1,83 @@
+VOICE LINES - Wake Up If You Can
+============================================================
+Every line below plays from Assets/Resources/WakeUpVoice/<file>.
+To use your own voice (or a teammate's): record the line, export it as .wav,
+and save it over the file with the same name. That is all.
+Voices (Kokoro TTS, two voices blended per character, with natural pauses, breaths,
+acting direction and room sound): Narrator = bm_george + bm_fable, Him = am_liam + am_puck,
+Keeper = am_onyx + am_fenrir (deeper, hall echo), Mother = af_heart + af_bella.
+
+v_5af1e342.wav   Narrator  He always said he was fine.
+v_12a82952.wav   Narrator  Nobody asked twice.
+v_408c810c.wav   Narrator  Every day, a little more.
+v_469f3c68.wav   Him       Too much.
+v_28364347.wav   Him       I can't breathe.
+v_a143e994.wav   Him       I just want it to stop.
+v_d86d630e.wav   Narrator  Three days later, he still hasn't woken up.
+v_07a6b360.wav   Narrator  Somewhere deep inside, part of him doesn't want to.
+v_1d5cb866.wav             DREAM I  ·  SADNESS
+v_53489ab4.wav             DREAM II  ·  FEAR
+v_b335d536.wav             DREAM III  ·  DENIAL
+v_cd4627d1.wav   Him       Where... am I?
+v_5d2ef5a2.wav   Him       Why does this place feel so familiar?
+v_75c2e510.wav   Him       I need to find a way out...
+v_95324019.wav   Him       Wait... who's there?
+v_d71b78fa.wav   Him       Not again...
+v_606a3ad3.wav   Him       My chest is tight. Something is coming.
+v_1fa70f11.wav   Him       Every deadline, every voice... they followed me here.
+v_706d9eb1.wav   Him       Keep moving. Don't let it catch you.
+v_83806af7.wav   Him       The last dream.
+v_1efac06b.wav   Him       It's waiting for me. I can feel it.
+v_6fa4c372.wav   Him       No more running.
+v_44f67987.wav   Him       This time, I face it.
+v_b602125d.wav   Narrator  Everyone said he was doing great. He felt like he was disappearing.
+v_bfc8cfe3.wav   Narrator  Dinner alone again. His phone lit up. He let it ring.
+v_c5328b36.wav   Narrator  "I'm fine." He said it so often he almost believed it.
+v_9c436f20.wav   Narrator  What if they find out you're not enough?
+v_b0f8a458.wav   Narrator  Deadlines stacked like walls. He couldn't breathe between them.
+v_e8b0e966.wav   Narrator  "You can't fail. Everyone is counting on you."
+v_a7d5e340.wav   Narrator  He stopped answering. It was easier than explaining.
+v_f26f0868.wav   Narrator  "We just want you to be happy." He smiled. He didn't feel it.
+v_be4e6a07.wav   Narrator  One night he turned off his phone, and never turned it back on.
+v_9fc29ba5.wav   Narrator  From up here, you can see everything.
+v_4e759941.wav   Narrator  The others were only shadows. One of them is still hiding.
+v_daa10ad5.wav   Narrator  The light is spent. Run.
+v_de5b3707.wav   Narrator  Everything you held on to... becomes light. Fight back.
+v_1bce41d2.wav   Keeper    Not this one. It was never real.
+v_dbd2d380.wav   Keeper    You're not enough. You never were.
+v_7d866fc7.wav   Keeper    Nobody is waiting for you.
+v_44698f3d.wav   Keeper    Stay. It's easier here.
+v_800e0216.wav   Keeper    Enough... You've proven you can survive me.
+v_34fd80c4.wav   Keeper    So why keep fighting? Every time you reach for the light, I am the one standing in front of it.
+v_c661033c.wav   Keeper    You already know. I have been with you for a long time.
+v_51382adf.wav   Keeper    Because I know what is waiting on the other side.
+v_81e9471d.wav   Keeper    Look at me. Really look.
+v_1f306efe.wav   Him       I am you. The part of you that got so tired... it decided to stop.
+v_c16317c4.wav   Him       The pressure. The expectations. The voice that says it is never enough. It is all still out there.
+v_442179e2.wav   Him       You carried it alone until it crushed you. In here, nobody needs anything from you.
+v_e9172e41.wav   Him       So stay. It is quiet here. You don't have to be anyone.
+v_3e0d4f20.wav   Him       It will still be heavy. But you don't have to carry it alone this time.
+v_19828748.wav   Him       Tell someone. Let them help. I will get quieter, if you let them in.
+v_85f337b7.wav   Him       Rest, then. The fog will hold you.
+v_e71d77de.wav   Him       Who are you?
+v_d1df9799.wav   Him       Why won't you let me go?
+v_35e491ff.wav   Him       Why are you keeping me here?
+v_3871fe3c.wav   Him       What is waiting out there?
+v_5ddf87d2.wav   Him       I'm ready to wake up.
+v_2083b79d.wav   Him       Let me stay a little longer.
+v_fddf4125.wav   Narrator  The fog closes in, soft and quiet.
+v_f77f7dc7.wav   Narrator  Far away, someone is still waiting for you.
+v_357e7373.wav   Narrator  The dream begins again.
+v_059b9029.wav   Narrator  A hospital room. Morning light through the blinds.
+v_46e1b271.wav   Narrator  Someone is holding your hand. They never left.
+v_b3fe7492.wav   Narrator  It is still heavy. But you are not carrying it alone anymore.
+v_44762d74.wav   Mother    "...You're awake."
+v_585632fc.wav   Narrator  Weeks later.
+v_5023764e.wav   Narrator  He started saying how he really felt. First to his mom. Then to a counselor.
+v_c5c631d2.wav   Narrator  Some days were still heavy. He learned that was okay.
+v_3e083330.wav   Narrator  He slept. He went outside. He answered when his friends called.
+v_0dc73006.wav   Narrator  He stopped carrying everything alone.
+v_f308faa7.wav   Him       I'm still here. And I'm glad I am.
+v_065da9bc.wav   Narrator  WAKE UP IF YOU CAN
+v_2eb3fd4d.wav   Narrator  If you or someone you know is struggling, please talk to someone you trust. In the U.S., you can call or text 988 any time.
+v_2ff668a1.wav   Narrator  Thank you for playing.
