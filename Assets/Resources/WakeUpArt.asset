@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e5ff76854ca44c3ae0fabc88d5c3af0, type: 3}
+  m_Name: WakeUpArt
+  m_EditorClassIdentifier: Assembly-CSharp::WakeUpArt
+  keeperModel: {fileID: 0}
+  keeperScale: 1
+  keeperHeightOffset: 0
+  keeperAnimator: {fileID: 0}
+  treeModels: []
+  treeScaleRange: {x: 0.8, y: 1.3}
+  plantModels: []
+  plantScaleRange: {x: 0.8, y: 1.4}
+  groundTexture: {fileID: 0}
+  groundTiling: 1
+  crystalModel: {fileID: 0}
+  crystalScale: 1
+  playerModel: {fileID: 0}
+  playerScale: 1
+  menuBackground: {fileID: 0}
+  prologueVideo: {fileID: 0}
+  endingVideo: {fileID: 0}
+  keeperTalkVideo: {fileID: 0}
+  livingBetterVideo: {fileID: 0}
